@@ -1,0 +1,140 @@
+<!-- HERO -->
+<section class="hero">
+  <img class="hero__img" src="{{root}}assets/img/zaryglowani-hero-home.webp" alt="" fetchpriority="high">
+  <div class="hero__shade"></div>
+  <div class="wrap hero__in">
+    <p class="kicker">Escape room w Szczecinie</p>
+    <h1>Drzwi zaryglowane, czas ruszył.</h1>
+    <p class="hero__lead">Dwa pokoje przy ul. Heyki, każdy tylko dla waszej grupy.</p>
+    <a class="btn btn--sod btn--lg" href="#terminy">Zarezerwuj</a>
+    <a class="btn btn--line btn--lg next-slot" href="#terminy" hidden></a>
+  </div>
+  <div class="wrap hero__facts">
+    <dl class="facts">
+      <div><dt>Gracze</dt><dd>2-6<small> w pokoju</small></dd></div>
+      <div><dt>Cena za grupę</dt><dd>od 240<small> zł</small></dd></div>
+      <div><dt>Gra</dt><dd>75-90<small> min</small></dd></div>
+      <div><dt>Język</dt><dd>PL / EN</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- TERMINY -->
+{{booking}}
+
+<!-- POKOJE -->
+<section class="sec" id="pokoje" aria-labelledby="h-pokoje">
+  <div class="wrap">
+    <header class="sec__head">
+      <h2 id="h-pokoje">Dwa pokoje, dwa sposoby na kłopoty</h2>
+      <p class="sec__lead">Każdy pokój rezerwujecie na wyłączność. Nie dołączamy obcych osób, a cena dotyczy całej grupy.</p>
+    </header>
+
+    <div class="rooms">
+{{room_cards}}
+    </div>
+  </div>
+</section>
+
+<!-- CENNIK -->
+<section class="sec sec--panel" id="cennik" aria-labelledby="h-cennik">
+  <div class="wrap price-grid">
+    <header class="sec__head">
+      <h2 id="h-cennik">Policzcie sami</h2>
+      <p class="sec__lead">Płacicie za całą grupę. Każdy gracz ponad dwóch to 30 zł więcej, w weekend gra kosztuje 30 zł więcej.</p>
+      <a class="link" href="{{root}}cennik/">Pełne tabele cen</a>
+    </header>
+    {{calc}}
+  </div>
+</section>
+
+<!-- KROKI -->
+<section class="sec" aria-labelledby="h-kroki">
+  <div class="wrap">
+    <header class="sec__head">
+      <h2 id="h-kroki">Jak to wygląda krok po kroku</h2>
+    </header>
+    <ol class="steps">
+      <li><h3>Rezerwujecie termin online</h3><p>Wybieracie pokój, dzień i godzinę. Potwierdzenie przychodzi mailem od razu po rezerwacji.</p></li>
+      <li><h3>Przychodzicie 10 minut wcześniej</h3><p>Zostawiacie rzeczy w szafkach, mistrz gry tłumaczy zasady i wprowadza w historię.</p></li>
+      <li><h3>Rygiel się zasuwa</h3><p>Szukacie, łączycie fakty, otwieracie kolejne zamki. Podpowiedź dostajecie wtedy, gdy o nią poprosicie.</p></li>
+      <li><h3>Wychodzicie albo prawie</h3><p>Po grze mistrz gry opowiada, co zostało do odkrycia, i robi wam pamiątkowe zdjęcie.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- OKAZJE -->
+<section class="sec sec--panel" id="okazje" aria-labelledby="h-okazje">
+  <div class="wrap">
+    <header class="sec__head">
+      <h2 id="h-okazje">Na jaką okazję</h2>
+      <p class="sec__lead">Oba pokoje można zająć równolegle. Wtedy gra do 11 osób naraz.</p>
+    </header>
+    <div class="occ">
+      <a class="occ__item" href="{{root}}dla-firm/">
+        <img src="{{root}}assets/img/zaryglowani-firmy-800x600.webp" alt="" loading="lazy">
+        <div><h3>Integracja firmowa</h3><p>Dwa zespoły, dwa pokoje, jeden wynik do porównania przy kawie. Faktura VAT i terminy w godzinach pracy.</p></div>
+      </a>
+      <a class="occ__item" href="{{root}}urodziny/">
+        <img src="{{root}}assets/img/zaryglowani-lobby-800x600.webp" alt="" loading="lazy">
+        <div><h3>Urodziny i wieczory ze znajomymi</h3><p>Urodziny, wieczór panieński albo kawalerski bez sztywnego programu. Wystarczy termin i ekipa.</p></div>
+      </a>
+      <a class="occ__item" href="{{root}}vouchery/">
+        <img src="{{root}}assets/img/zaryglowani-voucher-800x600.webp" alt="" loading="lazy">
+        <div><h3>Voucher na prezent</h3><p>Obdarowany sam wybiera pokój i termin. Voucher wysyłamy mailem, gotowy do wydruku.</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="pytania" aria-labelledby="h-faq">
+  <div class="wrap faq-grid">
+    <header class="sec__head">
+      <h2 id="h-faq">Najczęstsze pytania</h2>
+      <a class="link" href="{{root}}faq/">Wszystkie pytania i odpowiedzi</a>
+    </header>
+    <div class="faq">
+      <details><summary>Ile kosztuje gra?</summary><p>Cena jest za całą grupę, nie za osobę. Ucieczka z konwoju kosztuje od 240 zł za 2 osoby, Zasypany tunel od 260 zł za 2 osoby. Każdy kolejny gracz to 30 zł więcej, a w weekendy gra jest droższa o 30 zł.</p></details>
+      <details><summary>Jak zarezerwować termin?</summary><p>Online, w kalendarzu rezerwacji. Wybieracie pokój, dzień i godzinę, podajecie liczbę graczy i język gry. Potwierdzenie przychodzi mailem.</p></details>
+      <details><summary>Czy będziemy grać z obcymi osobami?</summary><p>Nie. Każdy pokój rezerwujecie na wyłączność, niezależnie od tego, czy przychodzicie we dwoje, czy w szóstkę.</p></details>
+      <details><summary>Ile osób może grać?</summary><p>Ucieczka z konwoju jest dla 2-5 graczy, Zasypany tunel dla 2-6. Jeśli zarezerwujecie oba pokoje na tę samą godzinę, zagra jednocześnie do 11 osób.</p></details>
+      <details><summary>Czy można zmienić albo odwołać rezerwację?</summary><p>Tak. Dajcie nam znać jak najwcześniej, najlepiej co najmniej 24 godziny przed grą, a przełożymy termin bez kosztów.</p></details>
+      <details><summary>Czy mogę kupić voucher na prezent?</summary><p>Tak. Voucher obejmuje grę w wybranym pokoju, a obdarowany sam rezerwuje termin. Szczegóły są na stronie <a href="{{root}}vouchery/">vouchery</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="sec" aria-labelledby="h-blog">
+  <div class="wrap">
+    <header class="sec__head sec__head--row">
+      <div>
+        <h2 id="h-blog">Z bloga</h2>
+      </div>
+      <a class="link" href="{{root}}blog/">Wszystkie artykuły</a>
+    </header>
+    <div class="posts">
+{{home_posts}}
+    </div>
+  </div>
+</section>
+
+<!-- DOJAZD -->
+<section class="sec sec--panel" id="dojazd" aria-labelledby="h-dojazd">
+  <div class="wrap map-grid">
+    <div>
+      <h2 id="h-dojazd">Jak do nas trafić</h2>
+      <p class="sec__lead">Jesteśmy przy ul. Heyki na Kępie Parnickiej, wyspie tuż przy centrum. Z Dworca Głównego dojdziecie pieszo w około 10 minut, samochodem zjedziecie prosto z Trasy Zamkowej albo z ul. Energetyków.</p>
+      <ul class="where">
+        <li><b>Adres</b>ul. Heyki, 70-631 Szczecin</li>
+        <li><b>Godziny</b>Codziennie 10:00-23:00, wejścia według rezerwacji</li>
+      </ul>
+      <a class="btn btn--line" href="https://www.google.com/maps/dir/?api=1&amp;destination=ul.%20Heyki%2C%2070-631%20Szczecin" rel="noopener">Wyznacz trasę</a>
+    </div>
+    <div class="map js-map">
+      <button class="btn btn--sod" type="button">Pokaż mapę</button>
+      <small>Mapa OpenStreetMap ładuje się dopiero po kliknięciu.</small>
+    </div>
+  </div>
+</section>

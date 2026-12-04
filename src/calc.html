@@ -1,0 +1,24 @@
+<form class="calc" id="calc" onsubmit="return false">
+      <fieldset>
+        <legend>Pokój</legend>
+        <label class="opt"><input type="radio" name="room" value="1" checked><span>Ucieczka z konwoju</span></label>
+        <label class="opt"><input type="radio" name="room" value="2"><span>Zasypany tunel</span></label>
+      </fieldset>
+      <fieldset>
+        <legend>Kiedy</legend>
+        <label class="opt"><input type="radio" name="when" value="0" checked><span>Pon-pt</span></label>
+        <label class="opt"><input type="radio" name="when" value="1"><span>Sob-ndz</span></label>
+      </fieldset>
+      <div class="calc__players">
+        <label for="players">Liczba graczy</label>
+        <div class="stepper">
+          <button type="button" data-step="-1" aria-label="Mniej graczy">&minus;</button>
+          <output id="players" aria-live="polite">2</output>
+          <button type="button" data-step="1" aria-label="Więcej graczy">+</button>
+        </div>
+      </div>
+      <div class="calc__out">
+        <p><span id="total">240</span> zł</p>
+        <small id="per">120 zł na osobę</small>
+      </div>
+    </form>
